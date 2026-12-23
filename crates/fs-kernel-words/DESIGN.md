@@ -1,4 +1,4 @@
-# fs-components-words - Design
+# fs-kernel-words - Design
 
 Translatable text for FreeSynergy (ADR 0057, `conventions/coding.md` §2a). No Blinc, no engine (std and `fs-types`), so apps and components can both depend on it. The existing `labels.rs` of the workbenches is not changed; it can later be filled from a `Words`.
 

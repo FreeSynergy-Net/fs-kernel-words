@@ -1,6 +1,6 @@
 //! Tests of `Locale`: the BCP 47 parser, the normal form, the POSIX form and the chain.
 
-use fs_components_words::Locale;
+use fs_kernel_words::Locale;
 
 fn tag(s: &str) -> String {
     Locale::parse(s).unwrap().to_string()

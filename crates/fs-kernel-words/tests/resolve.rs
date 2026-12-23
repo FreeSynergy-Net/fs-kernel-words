@@ -3,7 +3,7 @@
 
 use std::collections::HashMap;
 
-use fs_components_words::{LanguageSource as S, Locale, resolve};
+use fs_kernel_words::{LanguageSource as S, Locale, resolve};
 
 const SUPPORTED: &[&str] = &["de", "en"];
 
@@ -92,13 +92,13 @@ fn language_takes_the_first_entry_with_a_supported_language() {
 #[test]
 fn the_real_environment_can_be_read_but_a_test_never_needs_it() {
     // ProcessEnv exists for the programs; here only that it answers for a name that is surely not set.
-    use fs_components_words::{Env, ProcessEnv};
+    use fs_kernel_words::{Env, ProcessEnv};
     assert_eq!(ProcessEnv.var("FS_NO_SUCH_VARIABLE_FOR_THE_TEST"), None);
 }
 
 #[test]
 fn a_broken_setting_file_is_reported_and_the_chain_goes_on_for_every_caller() {
-    use fs_components_words::{LanguageSetting, load_and_resolve};
+    use fs_kernel_words::{LanguageSetting, load_and_resolve};
     let d = std::env::temp_dir().join(format!("fs-words-resolve-{}", std::process::id()));
     let _ = std::fs::remove_dir_all(&d);
     std::fs::create_dir_all(&d).unwrap();

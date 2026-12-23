@@ -2,7 +2,7 @@
 //!
 //! Pattern: none — an example that uses `Words`, `Catalog` and `English`.
 
-use fs_components_words::{Args, Catalog, English, PolishPlural, TextId, Words};
+use fs_kernel_words::{Args, Catalog, English, PolishPlural, TextId, Words};
 
 const EN: &[(&str, &str)] = &[
     (

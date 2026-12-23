@@ -5,7 +5,7 @@
 
 use std::sync::Arc;
 
-use fs_components_words::{DateNames, Weekday, Width};
+use fs_kernel_words::{DateNames, Weekday, Width};
 
 struct Fixed;
 

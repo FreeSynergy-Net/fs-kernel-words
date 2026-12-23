@@ -5,7 +5,7 @@
 use std::ffi::OsString;
 use std::path::PathBuf;
 
-use fs_components_words::{LanguageSetting, Locale};
+use fs_kernel_words::{LanguageSetting, Locale};
 
 fn dir(name: &str) -> PathBuf {
     let d = std::env::temp_dir().join(format!("fs-words-setting-{name}-{}", std::process::id()));

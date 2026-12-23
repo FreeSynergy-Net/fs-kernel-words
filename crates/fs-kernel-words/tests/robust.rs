@@ -1,6 +1,6 @@
 //! Tests of hostile or odd input: depth, extreme values, strange templates, foreign `Words`.
 
-use fs_components_words::{
+use fs_kernel_words::{
     Args, Catalog, English, EnglishPlural, PolishPlural, Said, TextId, Words,
 };
 
@@ -76,7 +76,7 @@ fn validate_lists_every_faulty_template() {
     assert_eq!(c.validate(), vec![TextId::new("bad1"), TextId::new("bad2")]);
     assert_eq!(
         en(&[("a", "ok")]).validate(),
-        [] as [fs_components_words::TextId; 0]
+        [] as [fs_kernel_words::TextId; 0]
     );
     assert_eq!(
         English::new(&[("z", "{")]).validate(),

@@ -2,7 +2,7 @@
 //!
 //! Pattern: none (tests). Against the public API only.
 
-use fs_components_words::{Args, Catalog, EnglishPlural, Words};
+use fs_kernel_words::{Args, Catalog, EnglishPlural, Words};
 
 #[test]
 fn catalog_from_text_table() {

@@ -1,6 +1,6 @@
 //! Pattern: none (test). `with_week_start` sets, replaces and removes the `fw` keyword and keeps the rest of the tag.
 
-use fs_components_words::{Locale, WEEK_START_CHOICES, with_week_start};
+use fs_kernel_words::{Locale, WEEK_START_CHOICES, with_week_start};
 
 fn set(tag: &str, choice: &str) -> String {
     with_week_start(&Locale::parse(tag).unwrap(), choice).to_string()

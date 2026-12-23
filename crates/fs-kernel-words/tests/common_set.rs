@@ -1,6 +1,6 @@
 //! The shared words: every one has English and German and a meaning, and is asked for by its name.
 
-use fs_components_words::{Common, Readable, Templates, common_texts, read_texts};
+use fs_kernel_words::{Common, Readable, Templates, common_texts, read_texts};
 use fs_kernel_types::{
     BasicValue, CommonSets, Language, LanguageChain, Lookup, ObjectName, Required, Surroundings,
     Variants,

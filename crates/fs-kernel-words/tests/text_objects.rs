@@ -2,7 +2,7 @@
 
 use std::sync::Arc;
 
-use fs_components_words::{
+use fs_kernel_words::{
     Args, Catalog, Chosen, Common, CommonTexts, EnglishPlural, Extends, LanguageSource, Locale,
     Message, Pattern, Readable, Sentence, TextId,
 };

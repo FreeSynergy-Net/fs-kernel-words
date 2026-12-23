@@ -1,6 +1,6 @@
 //! Tests of named placeholders, against the `Words` trait only.
 
-use fs_components_words::{Args, English, Said, TextId, Value, Words};
+use fs_kernel_words::{Args, English, Said, TextId, Value, Words};
 
 fn say(table: &[(&str, &str)], id: &str, args: &Args) -> Said {
     let words: Box<dyn Words> = Box::new(English::new(table));

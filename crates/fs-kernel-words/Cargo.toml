@@ -1,5 +1,5 @@
 [package]
-name = "fs-components-words"
+name = "fs-kernel-words"
 description = "FreeSynergy translatable text (ADR 0057): Words trait, text objects (Readable, Message, the shared set), Catalog, DateNames interface"
 version.workspace = true
 edition.workspace = true

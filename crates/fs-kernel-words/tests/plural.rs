@@ -1,6 +1,6 @@
 //! Tests of plural selection and of the "a library fits behind it" proof.
 
-use fs_components_words::{
+use fs_kernel_words::{
     Args, Catalog, EnglishPlural, PluralCategory, PluralRules, PolishPlural, Said, TextId, Words,
 };
 

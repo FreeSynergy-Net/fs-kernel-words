@@ -1,4 +1,4 @@
-//! `fs-components-words`: text a person reads is translatable (ADR 0057, coding rules §2a).
+//! `fs-kernel-words`: text a person reads is translatable (ADR 0057, coding rules §2a).
 //!
 //! A program asks a [`Words`] for a sentence: a [`TextId`] plus named values ([`Args`], each with
 //! its kind). The template of the language decides word order, plural form and formatting. No UI
