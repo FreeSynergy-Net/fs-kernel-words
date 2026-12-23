@@ -1,7 +1,7 @@
 # mf2 3.0.0 gegen die offizielle MessageFormat-2-Suite
 
 Suite: unicode-org/message-format-wg, Commit 16372a6, `test/tests/**/*.json` (462 Faelle).
-Test: `crates/fs-components-mf2/tests/conformance.rs` (Branch unreviewed/mf2-conformance), direkt ueber `mf2` (Registry wie in `Mf2Texts`: string, number, integer, percent, offset; Bidi je Fall).
+Test: `crates/fs-kernel-mf2/tests/conformance.rs` (Branch unreviewed/mf2-conformance), direkt ueber `mf2` (Registry wie in `Mf2Texts`: string, number, integer, percent, offset; Bidi je Fall).
 Pruefung: Ausgabe (`exp`) gleich, und die Menge der Fehlertypen (`expErrors`, Syntax/Datenmodell beim Kompilieren, Laufzeit beim Formatieren) gleich. `expParts` wird NICHT geprueft (nur gezaehlt).
 
 | Datei | bestanden | fehlgeschlagen | nicht unterstuetzt | davon mit expParts |

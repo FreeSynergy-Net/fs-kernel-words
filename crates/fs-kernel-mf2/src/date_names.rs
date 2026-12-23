@@ -1,10 +1,10 @@
 //! `IcuDateNames`: the CLDR names of calendar fields, read with ICU4X from the `names.blob` of a language package.
 //!
 //! Pattern: Adapter – the formatters of ICU4X (`E` weekday, `M` month, `YM` month title, `MDE` day title) and the CLDR week
-//! data behind `fs_components_words::DateNames`. Each formatter is built once per (field set, length) and kept; the blob is
+//! data behind `fs_kernel_words::DateNames`. Each formatter is built once per (field set, length) and kept; the blob is
 //! owned by the provider that built them (no `Box::leak`). A value that does not exist (month 13) gives the neutral text.
 
-use fs_components_words::{DateNames, Weekday, Width};
+use fs_kernel_words::{DateNames, Weekday, Width};
 use icu_calendar::week::{WeekInformation, WeekPreferences};
 use icu_calendar::{Date, Gregorian};
 use icu_datetime::options::Length;

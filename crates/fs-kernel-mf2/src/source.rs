@@ -1,7 +1,7 @@
 //! `Source` and the text file format: one language, many messages.
 //!
 //! Pattern: Value object + a small parser. `MessageFormat` 2 defines the message, not a file of messages, so the container is
-//! the plainest one (the same idea as `Catalog::from_text` of `fs-components-words`): `id = message`, a message goes on
+//! the plainest one (the same idea as `Catalog::from_text` of `fs-kernel-words`): `id = message`, a message goes on
 //! over the following lines when they are indented, lines starting with `#` and blank lines between messages are skipped.
 //! An id is letters, digits, `-`, `_`, `.`. The message is MF2 as it stands (`Hello, {$name}!`, or
 //! `.input {$n :number} .match $n one {{{$n} file}} * {{{$n} files}}`).

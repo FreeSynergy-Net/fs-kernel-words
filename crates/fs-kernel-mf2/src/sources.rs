@@ -6,7 +6,7 @@
 use std::collections::HashMap;
 use std::sync::Mutex;
 
-use fs_components_words::Locale;
+use fs_kernel_words::Locale;
 
 use crate::backend::Compiled;
 use crate::date_data::registry_for;

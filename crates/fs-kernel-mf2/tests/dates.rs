@@ -3,8 +3,8 @@
 
 use std::sync::Arc;
 
-use fs_components_mf2::{DateData, Mf2Texts, NoDates, Source};
-use fs_components_words::{Args, Locale, TextId, Words};
+use fs_kernel_mf2::{DateData, Mf2Texts, NoDates, Source};
+use fs_kernel_words::{Args, Locale, TextId, Words};
 
 const THEN: i64 = 1_795_694_700; // 2026-11-26 12:05 UTC
 

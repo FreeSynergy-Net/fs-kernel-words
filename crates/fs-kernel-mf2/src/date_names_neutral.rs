@@ -4,7 +4,7 @@
 //! date functions (`Mon`, `11`, `2026-11`, week on Monday as in ISO 8601). There is no table of words of any language
 //! here; `IcuDateNames` also falls back to these functions for a value that does not exist (month 13).
 
-use fs_components_words::{DateNames, Weekday, Width};
+use fs_kernel_words::{DateNames, Weekday, Width};
 
 /// The ISO 8601 abbreviations of the weekdays, the same for every width (a neutral text has no languages).
 const WEEKDAYS: [&str; 7] = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];

@@ -7,7 +7,7 @@
 //! inside `mf2`. Dates and times are handed over as real `mf2` dates; a language with a date table formats them by the
 //! language, one without shows them neutrally and the message stays (see `date_data.rs`).
 
-use fs_components_words::{Args, Said, TextId, Value, Words};
+use fs_kernel_words::{Args, Said, TextId, Value, Words};
 // The host `mf2` runs on: `Cargo.toml` asks for one per target, and this is the one place in the code that names it.
 #[cfg(not(all(target_arch = "wasm32", target_os = "unknown")))]
 use mf2::host_std as host;

@@ -3,8 +3,8 @@
 
 use std::sync::Arc;
 
-use fs_components_mf2::{DateDir, date_names};
-use fs_components_words::{DateNames, Locale, Weekday, Width};
+use fs_kernel_mf2::{DateDir, date_names};
+use fs_kernel_words::{DateNames, Locale, Weekday, Width};
 
 fn names(tag: &str) -> Arc<dyn DateNames> {
     let dir =

@@ -7,7 +7,7 @@
 
 use std::sync::Arc;
 
-use fs_components_words::{DateNames, Locale};
+use fs_kernel_words::{DateNames, Locale};
 use icu_locale::Locale as IcuLocale;
 use icu_provider_blob::BlobDataProvider;
 

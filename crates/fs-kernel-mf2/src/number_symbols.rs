@@ -8,7 +8,7 @@
 use std::collections::HashMap;
 use std::sync::{Mutex, OnceLock, PoisonError};
 
-use fs_components_words::{Args, Locale};
+use fs_kernel_words::{Args, Locale};
 
 use crate::backend::Compiled;
 use crate::date_data::registry_for;

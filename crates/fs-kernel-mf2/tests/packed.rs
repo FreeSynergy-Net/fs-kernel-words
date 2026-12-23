@@ -6,8 +6,8 @@
 use std::path::{Path, PathBuf};
 use std::sync::Arc;
 
-use fs_components_mf2::{DateData, DateDir, LoadError, Mf2Texts, NoDates};
-use fs_components_words::{Args, Locale, TextId, Words};
+use fs_kernel_mf2::{DateData, DateDir, LoadError, Mf2Texts, NoDates};
+use fs_kernel_words::{Args, Locale, TextId, Words};
 
 const THEN: i64 = 1_795_694_700; // 2026-11-26 12:05 UTC
 

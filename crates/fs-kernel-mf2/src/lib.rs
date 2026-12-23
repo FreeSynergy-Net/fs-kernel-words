@@ -1,4 +1,4 @@
-//! `fs-components-mf2`: the texts of FreeSynergy as Unicode `MessageFormat` 2 (ADR 0057), behind the `Words` trait.
+//! `fs-kernel-mf2`: the texts of FreeSynergy as Unicode `MessageFormat` 2 (ADR 0057), behind the `Words` trait.
 //!
 //! Two ways to get texts. The RUNTIME way: [`Mf2Texts::from_packed`] loads the catalogs the packer wrote (`fs-release
 //! pack-texts`: `manifest.mf2m`, `<language>.<hash>.mf2b`, and one date table per language `dates/<tag>/icu.table`); no parser
@@ -7,9 +7,9 @@
 //! way (feature `compile`, on by default until wave C of the texts draft): one text file per language next to the code
 //! (`texts/en.mf2`, `texts/de.mf2`), embedded with `include_str!`, compiled when a message is first asked for, and
 //! [`check_pairs`], the build-time check every crate with texts runs as a test. [`Mf2Texts`] is a
-//! [`Words`](fs_components_words::Words) over one locale and its fallback chain (`de-AT`, `de`, English). The library is `mf2`
+//! [`Words`](fs_kernel_words::Words) over one locale and its fallback chain (`de-AT`, `de`, English). The library is `mf2`
 //! (pinned to `=3.0.0`; see `DESIGN` for the licence and the reservations of ADR 0057). It is a separate crate so that
-//! `fs-components-words` stays std only.
+//! `fs-kernel-words` stays std only.
 //!
 //! Pattern: Adapter (`mf2` behind `Words`) + Chain (the languages) — this file only declares modules and re-exports.
 

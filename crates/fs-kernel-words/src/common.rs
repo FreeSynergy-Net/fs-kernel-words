@@ -34,7 +34,7 @@ pub trait Patterns {
 }
 
 /// Pattern: Strategy – this crate's template language. Its plural rule is the English (and German) one; a text with
-/// `MessageFormat` 2 values needs the maker of `fs-components-mf2`.
+/// `MessageFormat` 2 values needs the maker of `fs-kernel-mf2`.
 #[derive(Debug, Clone, Copy, Default)]
 pub struct Templates;
 

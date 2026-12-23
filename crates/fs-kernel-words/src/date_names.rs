@@ -1,7 +1,7 @@
 //! `DateNames`: the names of calendar fields in the language of the reader.
 //!
 //! Pattern: Strategy (Provider) – the CLDR names of calendar fields in the reader's language; ICU4X
-//! behind it (fs-components-mf2 `IcuDateNames`), a Null Object without data (`NeutralDateNames`).
+//! behind it (fs-kernel-mf2 `IcuDateNames`), a Null Object without data (`NeutralDateNames`).
 //! This file holds only the interface; there is no implementation and no language table here.
 
 /// A day of the week, numbered as in ISO 8601 (Monday = 1 … Sunday = 7).

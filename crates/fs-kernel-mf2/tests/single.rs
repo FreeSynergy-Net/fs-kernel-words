@@ -1,7 +1,7 @@
 //! A `MessageFormat` 2 message of a language map is filled by `mf2`.
 
-use fs_components_mf2::Mf2Patterns;
-use fs_components_words::{Args, Common, Readable, Sentence, read_texts};
+use fs_kernel_mf2::Mf2Patterns;
+use fs_kernel_words::{Args, Common, Readable, Sentence, read_texts};
 use fs_kernel_types::{
     BasicValue, CommonSets, Language, LanguageChain, Lookup, ObjectName, Surroundings,
 };
@@ -34,7 +34,7 @@ fn a_broken_message_is_refused() {
 
 #[test]
 fn the_shared_words_read_the_same_through_mf2() {
-    let file = include_str!("../../fs-components-words/texts/common.as2.json");
+    let file = include_str!("../../fs-kernel-words/texts/common.as2.json");
     let texts = read_texts(file, &Mf2Patterns).unwrap();
     let around = around("de", CommonSets::default().with(texts));
     let cancel = Common::new(ObjectName::parse("common.cancel").unwrap());

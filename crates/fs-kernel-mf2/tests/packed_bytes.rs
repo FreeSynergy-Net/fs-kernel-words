@@ -3,8 +3,8 @@
 
 use std::path::{Path, PathBuf};
 
-use fs_components_mf2::{DateDir, LoadError, Mf2Texts, PackedBytes};
-use fs_components_words::{Args, Locale, Words};
+use fs_kernel_mf2::{DateDir, LoadError, Mf2Texts, PackedBytes};
+use fs_kernel_words::{Args, Locale, Words};
 
 fn packed() -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/data/packed")

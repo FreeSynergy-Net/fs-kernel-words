@@ -7,7 +7,7 @@
 use std::collections::{BTreeMap, BTreeSet};
 
 use crate::Source;
-use fs_components_words::Locale;
+use fs_kernel_words::Locale;
 
 use crate::source::entries;
 
@@ -90,7 +90,7 @@ pub fn check_counts(
     id: &str,
     count_variable: &str,
 ) -> Vec<String> {
-    use fs_components_words::{Args, TextId, Words};
+    use fs_kernel_words::{Args, TextId, Words};
     let texts = crate::Mf2Texts::new(sources, locale);
     let mut said = Vec::new();
     let mut problems = Vec::new();

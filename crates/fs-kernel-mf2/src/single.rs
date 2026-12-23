@@ -1,12 +1,12 @@
 //! One single `MessageFormat` 2 message as `Words`: what a language map of a text object holds (feature `compile`).
 //!
 //! Pattern: Adapter — `Mf2Texts` of one language with one message, and `Mf2Patterns` as the maker the text reader of
-//! `fs-components-words` asks, so a `Pattern` of an AS2 map is filled by `mf2`.
+//! `fs-kernel-words` asks, so a `Pattern` of an AS2 map is filled by `mf2`.
 
 use std::collections::HashMap;
 use std::sync::{Arc, Mutex};
 
-use fs_components_words::{Pattern, PatternError, Patterns, TextId};
+use fs_kernel_words::{Pattern, PatternError, Patterns, TextId};
 use fs_kernel_types::{BasicValue, Language};
 
 use crate::Mf2Texts;
