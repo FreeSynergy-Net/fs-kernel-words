@@ -16,7 +16,7 @@ default = ["compile"]
 compile = ["mf2/compile"]
 
 [dependencies]
-fs-kernel-words = { path = "../fs-kernel-words", version = "0.17.0", registry = "freesynergy" }
+fs-kernel-words = { path = "../fs-kernel-words", version = "0.17.1", registry = "freesynergy" }
 # `Language`, the tag of one single message.
 fs-kernel-types = { workspace = true }
 # The reader of packed catalogs and manifests (no writer) and the date table of a language (`with_server_data`, no axum).
