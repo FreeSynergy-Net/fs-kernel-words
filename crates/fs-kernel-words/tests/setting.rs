@@ -18,30 +18,44 @@ fn os(s: &str) -> Option<OsString> {
     Some(s.into())
 }
 
+/// An absolute folder on every platform (`/c` is not absolute on Windows).
+fn abs(name: &str) -> String {
+    if cfg!(windows) {
+        format!("C:\\{name}")
+    } else {
+        format!("/{name}")
+    }
+}
+
+fn under(root: &str, parts: &[&str]) -> PathBuf {
+    parts.iter().fold(PathBuf::from(root), |p, x| p.join(x))
+}
+
 #[test]
 fn the_files_follow_the_xdg_rule() {
+    let (c, h) = (abs("c"), abs("h"));
     let shared = |x, h| LanguageSetting::shared(x, h).map(|s| s.file().to_path_buf());
     assert_eq!(
-        shared(os("/c"), os("/h")),
-        Some("/c/freesynergy/language".into())
+        shared(os(&c), os(&h)),
+        Some(under(&c, &["freesynergy", "language"]))
     );
     assert_eq!(
-        shared(None, os("/h")),
-        Some("/h/.config/freesynergy/language".into())
+        shared(None, os(&h)),
+        Some(under(&h, &[".config", "freesynergy", "language"]))
     );
     // A relative $XDG_CONFIG_HOME is ignored, a relative HOME is no home.
     assert_eq!(
-        shared(os("rel"), os("/h")),
-        Some("/h/.config/freesynergy/language".into())
+        shared(os("rel"), os(&h)),
+        Some(under(&h, &[".config", "freesynergy", "language"]))
     );
     assert_eq!(shared(os("rel"), os("rel")), None);
     assert_eq!(shared(None, None), None);
-    let own = LanguageSetting::program("tasks", os("/c"), os("/h")).unwrap();
-    assert_eq!(own.file(), PathBuf::from("/c/freesynergy/tasks/language"));
-    let own = LanguageSetting::program("wiki-2", None, os("/h")).unwrap();
+    let own = LanguageSetting::program("tasks", os(&c), os(&h)).unwrap();
+    assert_eq!(own.file(), under(&c, &["freesynergy", "tasks", "language"]));
+    let own = LanguageSetting::program("wiki-2", None, os(&h)).unwrap();
     assert_eq!(
         own.file(),
-        PathBuf::from("/h/.config/freesynergy/wiki-2/language")
+        under(&h, &[".config", "freesynergy", "wiki-2", "language"])
     );
 }
 
@@ -51,11 +65,11 @@ fn a_program_name_is_an_identifier_never_a_path() {
         "", "../x", "..", ".", "/etc", "a/b", "Tasks", "-x", "a b", "a\u{e4}", "x/../y", "a.b",
     ] {
         assert!(
-            LanguageSetting::program(bad, os("/c"), os("/h")).is_none(),
+            LanguageSetting::program(bad, os(&abs("c")), os(&abs("h"))).is_none(),
             "{bad:?}"
         );
     }
-    assert!(LanguageSetting::program("fs-files2", os("/c"), os("/h")).is_some());
+    assert!(LanguageSetting::program("fs-files2", os(&abs("c")), os(&abs("h"))).is_some());
 }
 
 #[test]
