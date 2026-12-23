@@ -1,8 +1,6 @@
 //! Tests of hostile or odd input: depth, extreme values, strange templates, foreign `Words`.
 
-use fs_kernel_words::{
-    Args, Catalog, English, EnglishPlural, PolishPlural, Said, TextId, Words,
-};
+use fs_kernel_words::{Args, Catalog, English, EnglishPlural, PolishPlural, Said, TextId, Words};
 
 fn en(table: &[(&str, &str)]) -> Catalog {
     Catalog::from_table(EnglishPlural, table)

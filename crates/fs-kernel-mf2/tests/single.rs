@@ -1,10 +1,10 @@
 //! A `MessageFormat` 2 message of a language map is filled by `mf2`.
 
 use fs_kernel_mf2::Mf2Patterns;
-use fs_kernel_words::{Args, Common, Readable, Sentence, read_texts};
 use fs_kernel_types::{
     BasicValue, CommonSets, Language, LanguageChain, Lookup, ObjectName, Surroundings,
 };
+use fs_kernel_words::{Args, Common, Readable, Sentence, read_texts};
 
 const FILE: &str = r#"{"items":[{"type":"fs:Text","id":"files.deleted","summary":"after deleting","contentMap":{
   "en":".input {$n :number} .match $n one {{{$n} file}} * {{{$n} files}}",

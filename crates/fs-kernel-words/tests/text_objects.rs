@@ -2,14 +2,14 @@
 
 use std::sync::Arc;
 
-use fs_kernel_words::{
-    Args, Catalog, Chosen, Common, CommonTexts, EnglishPlural, Extends, LanguageSource, Locale,
-    Message, Pattern, Readable, Sentence, TextId,
-};
 use fs_kernel_types::kit::variants::run;
 use fs_kernel_types::{
     BasicValue, CommonSets, Language, LanguageChain, Line, ObjectName, Reason, Surroundings, Text,
     TextObject, Translated, Used,
+};
+use fs_kernel_words::{
+    Args, Catalog, Chosen, Common, CommonTexts, EnglishPlural, Extends, LanguageSource, Locale,
+    Message, Pattern, Readable, Sentence, TextId,
 };
 
 fn language(tag: &str) -> Language {
